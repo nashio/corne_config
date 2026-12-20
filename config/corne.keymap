@@ -63,7 +63,7 @@
         };
 
         Lower {
-            display-name = "Lower";
+            display-name = "Layer 1";
             bindings = <
 &kp GRAVE      &kp N1     &kp N2     &kp N3     &kp N4         &kp N5         &kp LS(MINUS)  &kp LS(EQUAL)  &kp LS(BSLH)   &kp LS(N9)  &kp LS(N0)  &trans
 &kp LA(TAB)    &kp N6     &kp N7     &kp N8     &kp LS(N9)     &kp LS(N0)     &kp MINUS      &kp EQUAL      &kp BSLH       &trans      &trans      &trans
@@ -73,7 +73,7 @@
         };
 
         Raise {
-            display-name = "Raise";
+            display-name = "Layer 2";
             bindings = <
 &kp LS(GRAVE)  &kp LS(N1) &kp LS(N2) &kp LS(N3) &kp LS(N4)     &kp LS(N5)     &kp LS(N6)     &kp LS(N7)     &kp LS(N8)     &kp LBKT    &kp RBKT    &trans
 &none          &kp LS(N1) &kp LS(N2) &kp LS(N3) &kp LS(N4)     &kp LS(N5)     &kp LEFT       &kp DOWN       &kp UP         &kp RIGHT   &none       &trans
@@ -83,7 +83,7 @@
         };
 
         Symbols {
-            display-name = "symbols";
+            display-name = "Layer 3";
             bindings = <
 &trans         &kp N1     &kp N2     &kp N3     &kp N4         &kp N5         &trans         &trans         &trans         &kp LBKT    &kp RBKT    &none
 &trans         &kp N6     &kp N7     &kp N8     &kp N9         &kp N0         &kp LEFT       &kp DOWN       &kp UP         &kp RIGHT   &trans      &trans
