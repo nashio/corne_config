@@ -89,7 +89,7 @@
         };
 
         Symbols {
-            display-name = "Layer 3";
+            display-name = "M3";
             bindings = <
 &trans           &kp N1     &kp N2     &kp N3     &kp N4         &kp N5         &trans         &trans         &trans         &kp LS(LBKT) &kp LS(RBKT) &to 0
 &trans           &kp N6     &kp N7     &kp N8     &kp N9         &kp N0         &kp LEFT       &kp DOWN       &kp UP         &kp RIGHT    &trans       &trans
