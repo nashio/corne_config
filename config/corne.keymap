@@ -47,6 +47,12 @@
             key-positions = <11 24>;
             layers = <0>;
         };
+
+        screenshot {
+            bindings = <&kp LG(LS(N4))>;
+            key-positions = <28 29>;
+            layers = <0 3>;
+        };
     };
 
     keymap {
@@ -55,10 +61,10 @@
         default_layer {
             display-name = "Base";
             bindings = <
-&lt 2 TAB         &kp Q  &kp W  &kp E         &kp R           &kp T          &kp Y         &kp U            &kp I      &kp O    &kp P     &kp BSPC
-&mt LCTRL ESCAPE  &kp A  &kp S  &kp D         &kp F           &kp G          &kp H         &kp J            &kp K      &kp L    &kp SEMI  &kp SQT
-&kp LEFT_ALT      &kp Z  &kp X  &kp C         &kp V           &kp B          &kp N         &kp M            &kp COMMA  &kp DOT  &kp FSLH  &kp ENTER
-                                &kp LEFT_GUI  &kp LEFT_SHIFT  &lt 1 SPACE    &lt 2 SPACE   &kp RIGHT_SHIFT  &mo 3
+&lt 3 TAB         &kp Q       &kp W  &kp E  &kp R  &kp T       &kp Y       &kp U      &kp I      &kp O    &kp P     &lt 1 BSPC
+&mt LCTRL ESCAPE  &kp A       &kp S  &kp D  &kp F  &kp G       &kp H       &kp J      &kp K      &kp L    &kp SEMI  &mt LALT SQT
+&mo 1             &mt LALT Z  &kp X  &kp C  &kp V  &kp B       &kp N       &kp M      &kp COMMA  &kp DOT  &kp FSLH  &kp ENTER
+                                           &kp LGUI &kp LSHFT &kp SPACE   &kp SPACE  &kp RSHFT  &mo 2
             >;
         };
 
@@ -77,7 +83,7 @@
             bindings = <
 &kp LS(GRAVE)  &kp LS(N1) &kp LS(N2) &kp LS(N3) &kp LS(N4)     &kp LS(N5)     &kp LS(N6)     &kp LS(N7)     &kp LS(N8)     &kp LBKT    &kp RBKT    &trans
 &none          &kp LS(N1) &kp LS(N2) &kp LS(N3) &kp LS(N4)     &kp LS(N5)     &kp LEFT       &kp DOWN       &kp UP         &kp RIGHT   &none       &trans
-&kp LC(LS(I))  &kp LS(N6) &kp LS(N7) &kp LS(N8) &kp LS(N9)     &kp LS(N0)     &trans         &trans         &trans         &trans      &trans      &trans
+&kp LC(LS(BSLH)) &kp LS(N6) &kp LS(N7) &kp LS(N8) &kp LS(N9)   &kp LS(N0)     &trans         &trans         &trans         &trans      &trans      &trans
                                      &trans     &trans         &trans         &trans         &trans         &trans
             >;
         };
@@ -85,9 +91,9 @@
         Symbols {
             display-name = "Layer 3";
             bindings = <
-&trans         &kp N1     &kp N2     &kp N3     &kp N4         &kp N5         &trans         &trans         &trans         &kp LBKT    &kp RBKT    &none
-&trans         &kp N6     &kp N7     &kp N8     &kp N9         &kp N0         &kp LEFT       &kp DOWN       &kp UP         &kp RIGHT   &trans      &trans
-&kp LC(LS(I))  &trans     &trans     &trans     &kp LG(LS(N4)) &kp LG(LS(N3)) &kp LC(LS(TAB)) &trans        &trans         &kp LC(TAB) &trans      &trans
+&trans           &kp N1     &kp N2     &kp N3     &kp N4         &kp N5         &trans         &trans         &trans         &kp LS(LBKT) &kp LS(RBKT) &to 0
+&trans           &kp N6     &kp N7     &kp N8     &kp N9         &kp N0         &kp LEFT       &kp DOWN       &kp UP         &kp RIGHT    &trans       &trans
+&kp LC(LS(BSLH)) &trans     &trans     &trans     &kp LG(LS(N4)) &kp LG(LS(N3)) &kp LC(LS(TAB)) &trans        &trans         &kp LC(TAB)  &trans       &trans
                                      &trans     &trans         &trans         &trans         &trans         &trans
             >;
         };
