@@ -88,7 +88,7 @@
             >;
         };
 
-        Symbols {
+        ThirdLayer {
             display-name = "M3";
             bindings = <
 &trans           &kp N1     &kp N2     &kp N3     &kp N4         &kp N5         &trans         &trans         &trans         &kp LS(LBKT) &kp LS(RBKT) &to 0
